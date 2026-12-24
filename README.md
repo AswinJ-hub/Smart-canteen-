@@ -160,7 +160,7 @@ One Platform. Multiple Food Outlets. Zero Unnecessary Waiting.
 
 🌐 Live Website
 
-"Visit Smart Canteen" (YOUR_VERCEL_WEBSITE_URL)
+"Visit Smart Canteen" (https://smart-canteen-aswin-j.vercel.app/)
 
 Replace the placeholder above with your deployed Vercel URL.
 
