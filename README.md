@@ -7,7 +7,7 @@ Order First. Get Your Token. Skip the Queue.
 </p><p align="center">
   <img src="https://img.shields.io/badge/Project-Smart%20Canteen-16a34a?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Platform-Web%20Application-2563eb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Prototype-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Active Development-orange?style=for-the-badge" />
 </p>---
 
 🚀 What is Smart Canteen?
