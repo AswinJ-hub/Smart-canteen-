@@ -162,7 +162,6 @@ One Platform. Multiple Food Outlets. Zero Unnecessary Waiting.
 
 "Visit Smart Canteen" (https://smart-canteen-aswin-j.vercel.app/)
 
-Replace the placeholder above with your deployed Vercel URL.
 
 ---
 
@@ -170,10 +169,8 @@ Replace the placeholder above with your deployed Vercel URL.
 
 Project: Smart Canteen
 Tagline: Order First. Get Your Token. Skip the Queue.
-Competition: OpenVerse 26
 Category: Digital Food Ordering & Management
-Project Type: Hackathon Prototype
-Developer: Solo Participant
+
 
 ---
 
